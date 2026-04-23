@@ -1,0 +1,4 @@
+interface:
+  display_name: "Extract Book Rules"
+  short_description: "Extract source-faithful rules from books"
+  default_prompt: "Use $extract-book-rules to extract source-faithful programming rules from a PDF or ePUB book."
