@@ -20,6 +20,8 @@ Use this checklist before final delivery.
 ## Structure
 
 - Chapters follow the book order.
+- Chapters with no extracted rules are omitted entirely.
+- Chapter numbers match the book's own numbering even when some chapters are omitted.
 - Rule codes are unique and ordered within each chapter.
 - Page references are present when PDF page mapping is available.
 - `source_note` is used only for real scope constraints such as platform, version, or tool.

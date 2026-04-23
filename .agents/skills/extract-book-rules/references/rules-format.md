@@ -16,7 +16,9 @@ Required chapter fields:
 
 - `chapter_number`: Numeric chapter number.
 - `chapter_title`: Exact or normalized chapter title from the book.
-- `rules`: Array of rule objects in chapter order.
+- `rules`: Non-empty array of rule objects in chapter order.
+
+Omit any chapter that has no rules. Preserve the original `chapter_number` for every chapter you do include so page references and rule codes stay anchored to the book's own numbering. Chapter numbers in the resulting JSON are therefore allowed to be non-contiguous.
 
 ## Rule Object
 

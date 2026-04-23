@@ -15,6 +15,8 @@ description: Extract source-faithful compact rules from programming or technical
 6. Validate JSON, Markdown, examples, code fences, duplicates, and renderer round-trip before reporting completion.
 7. Do a final quality pass for usefulness: remove dump-like entries, expand `why` only from the book's reasoning, and add examples only when book-backed and helpful.
 
+Omit chapters that yield no rules. Introductions, setup walkthroughs, glossaries, and similar book matter rarely produce actionable guidance; leave them out of `rules.json` rather than emitting empty `rules: []` arrays. Preserve original chapter numbers for the chapters that remain so page references and codes still line up with the book.
+
 ## Extraction Rules
 
 - Treat advice as a rule when the author explicitly recommends, discourages, warns against, or demonstrates a preferred pattern.

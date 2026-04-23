@@ -74,6 +74,11 @@ class RulesValidator
       return
     end
 
+    if chapter["rules"].empty?
+      errors << "chapter #{chapter_number} has no rules; omit chapters with no rules"
+      return
+    end
+
     chapter["rules"].each do |rule|
       code = rule["code"] || "(missing code)"
       context = "rule #{code}"
