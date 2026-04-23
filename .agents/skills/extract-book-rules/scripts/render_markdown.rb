@@ -98,7 +98,7 @@ class MarkdownRenderer
   end
 
   def field(label, value = nil)
-    value ? "**#{label}:** #{value}" : "**#{label}:**"
+    value ? "**#{label}:** #{value}  " : "**#{label}:**"
   end
 
   def normalize_trailing_newline(markdown)
